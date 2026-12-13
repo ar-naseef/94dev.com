@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>See your app working, for free, in 48 hours | 94DEV</title>
+    <meta
+      name="description"
+      content="Send your idea. In 48 hours you get a working prototype of your app that you can click through. Free, with no obligation."
+    />
+    <!-- This page is for one ad campaign. Search engines must not list it, and the website does not link to it. -->
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#080d24" />
+    <link rel="icon" href="/img/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/site.css" />
+  </head>
+
+  <body class="campaign">
+    <a class="skip" href="#main">Skip to the content</a>
+
+    <header class="site-header">
+      <div class="bar">
+        <span class="logo"><img src="/img/logo.png" alt="94DEV" width="480" height="112" /></span>
+        <a class="btn small" href="#form">Tell me your idea</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="wrap split">
+          <div>
+            <h1>See your app working, for free, before you hire me.</h1>
+            <p class="lead">
+              Send me your idea. In 48 hours, I’ll build a working prototype of your app. Click through it, and share
+              it with your team.
+            </p>
+            <ul class="facts">
+              <li class="tag">Ready in 48 hours</li>
+              <li class="tag">Free</li>
+              <li class="tag">No obligation either way</li>
+            </ul>
+          </div>
+
+          <form
+            class="form"
+            id="form"
+            action="/api/request"
+            method="post"
+            data-request
+            data-thanks="Thanks. I got your idea and will reply by email."
+          >
+            <h2>Tell me your idea</h2>
+            <p class="hint">Type it, or record a quick voice note. A few sentences is enough.</p>
+            <input type="hidden" name="campaign" value="free-prototype" />
+            <div class="trap" aria-hidden="true">
+              <label>Leave this empty <input name="company_site" tabindex="-1" autocomplete="off" /></label>
+            </div>
+            <label>
+              Your idea
+              <textarea
+                name="message"
+                placeholder="Example: an app where my customers can book and pay for home cleaning."
+              ></textarea>
+            </label>
+            <div class="voice">
+              <button class="btn small" type="button">Record a voice note instead</button>
+              <button class="btn small" type="button" hidden>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                  <path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3" />
+                </svg>
+                Delete
+              </button>
+              <span class="hint">Up to 2 minutes.</span>
+              <audio controls hidden></audio>
+            </div>
+            <label>Your name <input name="name" required autocomplete="name" /></label>
+            <label>Email <input name="email" type="email" required autocomplete="email" /></label>
+            <button class="btn" type="submit">Send my idea</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+            <p class="hint">Free. No obligation either way.</p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section mist">
+        <div class="wrap">
+          <h2>What happens next</h2>
+          <ol class="grid steps">
+            <li class="card">
+              <b>Step 1</b>
+              <p>You send your idea</p>
+              <p class="small">Type it or record a voice note. A few sentences is enough.</p>
+            </li>
+            <li class="card">
+              <b>Step 2</b>
+              <p>I build it in 48 hours</p>
+              <p class="small">A working prototype of your app, online, on a link.</p>
+            </li>
+            <li class="card">
+              <b>Step 3</b>
+              <p>You click through it</p>
+              <p class="small">Open it on your phone or computer, and share it with your team.</p>
+            </li>
+            <li class="card dark">
+              <b>Step 4</b>
+              <p>You decide</p>
+              <p class="small">
+                If it’s what you pictured, we plan the full build together. No obligation either way.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap split">
+          <div>
+            <h2>I’m Naseef from 94DEV</h2>
+            <p class="text">
+              I’m a founder myself, and I know hiring a developer is a risk. So I build first. You see your app working
+              before you decide anything.
+            </p>
+            <p class="text">
+              I run my own software product too, and it has over 50,000 users. My team and I have built software for
+              clients since 2019.
+            </p>
+          </div>
+          <figure class="card">
+            <blockquote>
+              “He picked up the project quickly, built the features we needed, and handled the backend and frontend
+              without us having to micromanage anything.”
+            </blockquote>
+            <figcaption><strong>Bogdan Guriev</strong>AI software product, October 2026</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section mist">
+        <div class="wrap split">
+          <h2 class="narrow">Questions founders ask</h2>
+          <div class="wide faq">
+            <details>
+              <summary>Is it really free?</summary>
+              <p>
+                Yes. The prototype costs nothing. If you like it, we talk about the full build. If you don’t, we stop
+                there. No obligation either way.
+              </p>
+            </details>
+            <details>
+              <summary>What is a working prototype?</summary>
+              <p>
+                A first version of your app that you can open and click through, on your phone or your computer. It
+                shows the main screens and the main steps a user takes. It is not the finished app.
+              </p>
+            </details>
+            <details>
+              <summary>Do I need to be technical?</summary>
+              <p>
+                No. Describe your idea in your own words, the way you would explain it to a friend. If something is
+                unclear, I’ll ask you.
+              </p>
+            </details>
+            <details>
+              <summary>What happens after the prototype?</summary>
+              <p>
+                If it’s what you pictured, we plan the full build together: what to build first, how long it takes and
+                what it costs. You decide if you want to continue.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section dark glow closing">
+        <div class="wrap">
+          <h2>So, what are you building?</h2>
+          <p class="text">Tell me in a few sentences, or record a voice note.</p>
+          <a class="btn" href="#form">Tell me your idea</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="cols">
+          <div class="brand">
+            <img src="/img/logo.png" alt="94DEV" width="480" height="112" />
+            <p>94DEV LLC, 30 N Gould St, Ste R, Sheridan, Wyoming 82801, USA</p>
+          </div>
+        </div>
+        <div class="legal">
+          <p>© 2026 94DEV LLC</p>
+          <ul>
+            <li><a href="/privacy-policy.html">Privacy</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/js/site.js" defer></script>
+  </body>
+</html>
