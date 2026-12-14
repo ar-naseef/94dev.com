@@ -2,6 +2,16 @@
    Three colors only: dark navy, white (with a light grey), and one blue.
    One font: Geist. Used by every page on the site. */
 
+/* The Geist font is served from this website. One file holds all weights.
+   Licence: SIL Open Font License 1.1 (github.com/vercel/geist-font). */
+@font-face {
+  font-family: "Geist";
+  src: url("/fonts/geist-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --ink: #080d24; /* dark navy: dark sections, and text on light sections */
   --mist: #f5f6f8; /* light grey sections */
@@ -952,6 +962,7 @@ figcaption {
   color: var(--muted);
 }
 
+.work h2,
 .work h3 {
   margin-top: 10px;
   font-size: 22px;
