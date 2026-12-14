@@ -974,6 +974,18 @@ figcaption {
   color: var(--muted);
 }
 
+/* The ad video: tall phone format, beside the text about Naseef. */
+.split > .clip {
+  flex: 0 1 300px;
+  height: auto;
+  border-radius: 20px;
+  background: var(--ink);
+}
+
+.clip + div .card {
+  margin-top: 32px;
+}
+
 .closing {
   text-align: center;
 }
